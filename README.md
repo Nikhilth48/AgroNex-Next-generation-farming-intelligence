@@ -1,4 +1,4 @@
-# AI-Driven-crop-recommendation-system
+# AgroNex Next-Generation farming intelligence
 
 **AI Farming Assistant** is a modern, AI-powered agricultural web application designed to empower farmers with data-driven insights. Built with React and Express.js, it features a context-aware multilingual AI chatbot, real-time crop disease detection using computer vision, personalized crop recommendations based on soil data, and live market prices. The platform bridges the gap between advanced Generative AI and traditional farming to optimize yield and crop health.
 
