@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Coding\\SmartAgriAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\controllers\\soilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\controllers\\soilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\controllers\\diseasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\controllers\\diseasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\controllers\\marketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\controllers\\marketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\controllers\\croprecommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\controllers\\croprecommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\weatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\weatherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\marketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\marketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\dtos\\croprecommendationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\dtos\\croprecommendationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\models\\crop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\models\\crop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\models\\soildata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\models\\soildata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\models\\croprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\models\\croprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\diseasedetectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\diseasedetectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\soilservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\soilservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\services\\croprecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\services\\croprecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|e:\\coding\\smartagriai\\smartagriai.api\\smartagriai.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A2C11EF-3BE1-17FC-A271-E92EB1FD8F0A}|SmartAgriAI.API\\SmartAgriAI.API.csproj|solutionrelative:smartagriai.api\\smartagriai.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RagService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\RagService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\RagService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\RagService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\RagService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:47:41.288Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Program.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Program.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Program.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:21:42.044Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CropRecommendationController.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\CropRecommendationController.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Controllers\\CropRecommendationController.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\CropRecommendationController.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Controllers\\CropRecommendationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:23:11.835Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MarketController.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\MarketController.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Controllers\\MarketController.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\MarketController.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Controllers\\MarketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:30:45.388Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DiseaseController.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\DiseaseController.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Controllers\\DiseaseController.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\DiseaseController.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Controllers\\DiseaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:35:33.436Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SoilController.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\SoilController.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Controllers\\SoilController.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\SoilController.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Controllers\\SoilController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:29:46.256Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherController.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\WeatherController.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Controllers\\WeatherController.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Controllers\\WeatherController.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Controllers\\WeatherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:30:29.661Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:40:55.845Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\WeatherService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\WeatherService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\WeatherService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\WeatherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:39:04.02Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MarketService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\MarketService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\MarketService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\MarketService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\MarketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:40:23.739Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CropRecommendationRequest.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\DTOs\\CropRecommendationRequest.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\DTOs\\CropRecommendationRequest.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\DTOs\\CropRecommendationRequest.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\DTOs\\CropRecommendationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:20:48.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Crop.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\Crop.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Models\\Crop.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\Crop.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Models\\Crop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:31:24.038Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Models\\User.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\User.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:31:40.503Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SoilData.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\SoilData.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Models\\SoilData.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\SoilData.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Models\\SoilData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:20:22.718Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CropRequest.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\CropRequest.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Models\\CropRequest.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Models\\CropRequest.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Models\\CropRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:31:15.096Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\GeminiService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\GeminiService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\GeminiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:38:56.442Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DiseaseDetectionService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\DiseaseDetectionService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\DiseaseDetectionService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\DiseaseDetectionService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\DiseaseDetectionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:38:48.641Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SoilService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\SoilService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\SoilService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\SoilService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\SoilService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T04:36:48.702Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CropRecommendationService.cs",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\CropRecommendationService.cs",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\Services\\CropRecommendationService.cs",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\Services\\CropRecommendationService.cs",
+              "RelativeToolTip": "SmartAgriAI.API\\Services\\CropRecommendationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:21:14.237Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SmartAgriAI.API",
+              "DocumentMoniker": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\SmartAgriAI.API.csproj",
+              "RelativeDocumentMoniker": "SmartAgriAI.API\\SmartAgriAI.API.csproj",
+              "ToolTip": "E:\\Coding\\SmartAgriAI\\SmartAgriAI.API\\SmartAgriAI.API.csproj",
+              "RelativeToolTip": "SmartAgriAI.API\\SmartAgriAI.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-07T20:19:33.851Z",
+              "OwnerCaption": "SmartAgriAI.API"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
